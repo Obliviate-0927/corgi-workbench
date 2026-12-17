@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "sources": [
     "国家税务总局",
     "财政部",
@@ -8,10 +8,28 @@
   ],
   "items": [
     {
+      "source": "财政部会计司",
+      "title": "郭婷婷会见国际会计准则理事会主席",
+      "date": "2026-12-16",
+      "url": "http://www.mof.gov.cn/zhengwuxinxi/tupianxinwen1/202612/t20261216_4006673.htm"
+    },
+    {
       "source": "中国人民银行",
       "title": "中越金融与货币合作工作组第七次会议召开",
       "date": "2026-12-16",
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121614334152205/index.html"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于印发《政府会计准则制度解释第8号》的通知",
+      "date": "2026-12-15",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于2027年度全国会计专业技术资格考试考务日程...",
+      "date": "2026-12-15",
+      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261214_4006444.htm"
     },
     {
       "source": "中国人民银行",
@@ -24,6 +42,12 @@
       "title": "财政部、海关总署、税务总局发布公告明确调整消费税征收环节等有关事项",
       "date": "2026-12-14",
       "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "郭婷婷出席全国高端会计人才培养项...",
+      "date": "2026-12-14",
+      "url": "http://kjs.mof.gov.cn/tpbd_3/202612/t20261214_4006533.htm"
     },
     {
       "source": "中国人民银行",
@@ -56,6 +80,12 @@
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114240587965/index.html"
     },
     {
+      "source": "财政部会计司",
+      "title": "稳步推进国家统一的可持续披露准则体系建设 助力...",
+      "date": "2026-12-11",
+      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261210_4006280.htm"
+    },
+    {
       "source": "中国人民银行",
       "title": "中国人民银行党委召开会议 传达学习贯彻中央经济工作会议精神",
       "date": "2026-12-11",
@@ -74,16 +104,34 @@
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html"
     },
     {
+      "source": "财政部会计司",
+      "title": "健全政府及非营利组织会计准则制度 服务财政科...",
+      "date": "2026-12-07",
+      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261203_4005825.htm"
+    },
+    {
       "source": "中国人民银行",
       "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
       "date": "2026-12-05",
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120515584864543/index.html"
     },
     {
+      "source": "财政部会计司",
+      "title": "以标准之治 赋能行业高质量发展迈上新台阶——新...",
+      "date": "2026-12-04",
+      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202611/t20261130_4005632.htm"
+    },
+    {
       "source": "中国人民银行",
       "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
       "date": "2026-12-04",
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "财政部召开中国会计审计准则体系发布20周年座谈会",
+      "date": "2026-12-04",
+      "url": "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261201_4005705.htm"
     },
     {
       "source": "中国人民银行",
@@ -98,6 +146,18 @@
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120317095689823/index.html"
     },
     {
+      "source": "财政部会计司",
+      "title": "关于征求《企业可持续披露准则第2号——生物多样...",
+      "date": "2026-12-01",
+      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "加强企业会计准则制度建设实施 提升企业会计信息...",
+      "date": "2026-11-27",
+      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202611/t20261126_4005500.htm"
+    },
+    {
       "source": "中国人民银行",
       "title": "中国人民银行发布《中国金融稳定报告（2026）》",
       "date": "2026-11-27",
@@ -110,6 +170,18 @@
       "url": "http://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202611/t20261124_4005326.htm"
     },
     {
+      "source": "财政部会计司",
+      "title": "建设中国特色、国际领先的会计体系 服务经济社会...",
+      "date": "2026-11-20",
+      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202611/t20261118_4004927.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "2026年中国内地与香港企业会计准则保持持续趋同",
+      "date": "2026-11-19",
+      "url": "http://kjs.mof.gov.cn/guojidongtai/202611/t20261118_4004929.htm"
+    },
+    {
       "source": "财政部",
       "title": "《财政部门行使行政处罚裁量权指导规范》修订印发",
       "date": "2026-11-13",
@@ -120,6 +192,18 @@
       "title": "财政部印发《会计改革与发展“十五五”规划》",
       "date": "2026-11-11",
       "url": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于印发《会计改革与发展 “十五五”规划》的通知",
+      "date": "2026-11-11",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于就国际可持续准则理事会发布的《国际财务报...",
+      "date": "2026-11-11",
+      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261109_4004283.htm"
     },
     {
       "source": "财政部",
@@ -152,100 +236,16 @@
       "url": "http://jkw.mof.gov.cn/zhengcefabu/202610/t20261014_4002838.htm"
     },
     {
-      "source": "财政部",
-      "title": "财政部 中国人民银行 金融监管总局关于实施居民购房贷款贴息政策的通知",
-      "date": "2026-09-29",
-      "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm"
+      "source": "财政部会计司",
+      "title": "关于就国际会计准则理事会发布的金融工具准则实...",
+      "date": "2026-10-12",
+      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202610/t20261012_4002610.htm"
     },
     {
-      "source": "财政部",
-      "title": "《紧急采购管理暂行办法》印发",
-      "date": "2026-09-14",
-      "url": "https://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "《关于加快农业保险高质量发展的实施方案》印发",
-      "date": "2026-09-11",
-      "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260911_3997257.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "《改善普通高中学校办学条件补助资金管理办法》修订印发",
-      "date": "2026-09-01",
-      "url": "http://jkw.mof.gov.cn/zhengcefabu/202609/t20260901_3996425.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "《会计师事务所职业责任保险实施办法》修订印发",
-      "date": "2026-08-28",
-      "url": "http://kjs.mof.gov.cn/zhengcefabu/202608/t20260827_3996207.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "非应税交易等增值税有关事项明确",
-      "date": "2026-08-28",
-      "url": "https://szs.mof.gov.cn/zhengcefabu/202608/t20260828_3996295.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "财政部制定实施《2027年政府收支分类科目》",
-      "date": "2026-08-27",
-      "url": "https://yss.mof.gov.cn/zhengceguizhang/202608/t20260826_3996140.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "财政部等三部门联合发文部署进一步做好财政金融协同促内需政策有关工作",
-      "date": "2026-08-21",
-      "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202608/t20260820_3995853.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "《企业会计准则第30号——财务报表列报》修订印发",
-      "date": "2026-08-05",
-      "url": "http://kjs.mof.gov.cn/zhengcefabu/202608/t20260805_3994927.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "四部门出台健全金融机构治理实施意见",
-      "date": "2026-07-31",
-      "url": "http://jrs.mof.gov.cn/zhengcefabu/gszl/202607/t20260731_3994642.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "财政部 税务总局关于调整部分能源资源行业企业城镇土地使用税政策的公告",
-      "date": "2026-07-28",
-      "url": "https://szs.mof.gov.cn/zhengcefabu/202607/t20260728_3994425.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "财政部 税务总局关于离岸信托 个人所得税有关事项的公告",
-      "date": "2026-07-24",
-      "url": "https://szs.mof.gov.cn/zhengcefabu/202607/t20260724_3994261.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "财政部等三部门印发《征收挥发性有机物环境保护税试点实施办法》",
-      "date": "2026-07-24",
-      "url": "https://szs.mof.gov.cn/zhengcefabu/202607/t20260724_3994251.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "财政部 税务总局 工业和信息化部关于调整节能汽车、新能源汽车车船税优惠政策的公告",
-      "date": "2026-07-03",
-      "url": "https://szs.mof.gov.cn/zhengcefabu/202607/t20260703_3992823.htm"
-    },
-    {
-      "source": "国家税务总局",
-      "title": "李强签署国务院令 公布《生产安全事故隐患排查治理条例》",
-      "date": "",
-      "url": "https://www.news.cn/politics/leaders/20261215/ec913971016f4c7d9a25f2cd641cd797/c.html"
-    },
-    {
-      "source": "国家税务总局",
-      "title": "国务院办公厅关于印发《“高效办成一件事”2026年度第二批重点事项清单》的通知",
-      "date": "",
-      "url": "https://www.gov.cn/zhengce/content/202609/content_7081880.htm"
+      "source": "财政部会计司",
+      "title": "关于征求《行政事业单位内部控制规范（修订征求...",
+      "date": "2026-10-09",
+      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202610/t20261008_3998563.htm"
     }
   ]
 }
