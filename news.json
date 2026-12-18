@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "sources": [
     "国家税务总局",
     "财政部",
@@ -7,6 +7,24 @@
     "中国人民银行"
   ],
   "items": [
+    {
+      "source": "财政部会计司",
+      "title": "关于印发《政府会计准则制度解释第8号》的通知",
+      "date": "2026-12-17",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm"
+    },
+    {
+      "source": "财政部",
+      "title": "财政部印发《政府会计准则制度解释第8号》",
+      "date": "2026-12-17",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "强化内部控制建设 提升单位治理效能 更加科学有...",
+      "date": "2026-12-17",
+      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261217_4006807.htm"
+    },
     {
       "source": "财政部会计司",
       "title": "郭婷婷会见国际会计准则理事会主席",
@@ -18,12 +36,6 @@
       "title": "中越金融与货币合作工作组第七次会议召开",
       "date": "2026-12-16",
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121614334152205/index.html"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "关于印发《政府会计准则制度解释第8号》的通知",
-      "date": "2026-12-15",
-      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm"
     },
     {
       "source": "财政部会计司",
@@ -171,12 +183,6 @@
     },
     {
       "source": "财政部会计司",
-      "title": "建设中国特色、国际领先的会计体系 服务经济社会...",
-      "date": "2026-11-20",
-      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202611/t20261118_4004927.htm"
-    },
-    {
-      "source": "财政部会计司",
       "title": "2026年中国内地与香港企业会计准则保持持续趋同",
       "date": "2026-11-19",
       "url": "http://kjs.mof.gov.cn/guojidongtai/202611/t20261118_4004929.htm"
@@ -240,12 +246,6 @@
       "title": "关于就国际会计准则理事会发布的金融工具准则实...",
       "date": "2026-10-12",
       "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202610/t20261012_4002610.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "关于征求《行政事业单位内部控制规范（修订征求...",
-      "date": "2026-10-09",
-      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202610/t20261008_3998563.htm"
     }
   ]
 }
