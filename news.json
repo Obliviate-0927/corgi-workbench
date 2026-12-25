@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sources": [
     "国家税务总局",
     "财政部",
@@ -7,6 +7,60 @@
     "中国人民银行"
   ],
   "items": [
+    {
+      "source": "财政部会计司",
+      "title": "推进科学合理的会计人才体系建设 强化高质量发展...",
+      "date": "2026-12-25",
+      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261225_4007312.htm"
+    },
+    {
+      "source": "财政部",
+      "title": "财政部印发《会计人才体系建设实施方案（2026—2030年）》",
+      "date": "2026-12-24",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于印发《会计人才体系建设实施方案（2026—203...",
+      "date": "2026-12-24",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm"
+    },
+    {
+      "source": "中国人民银行",
+      "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+      "date": "2026-12-24",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122417500040909/index.html"
+    },
+    {
+      "source": "中国人民银行",
+      "title": "中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
+      "date": "2026-12-24",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122417171214638/index.html"
+    },
+    {
+      "source": "中国人民银行",
+      "title": "2027年贵金属纪念币项目发行计划",
+      "date": "2026-12-24",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414251591598/index.html"
+    },
+    {
+      "source": "中国人民银行",
+      "title": "2027年普通纪念币发行计划",
+      "date": "2026-12-24",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414215459814/index.html"
+    },
+    {
+      "source": "中国人民银行",
+      "title": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四...",
+      "date": "2026-12-24",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414175325714/index.html"
+    },
+    {
+      "source": "中国人民银行",
+      "title": "中国人民银行副行长宣昌能出席金砖国家财政和央行副手视频会",
+      "date": "2026-12-24",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414191695096/index.html"
+    },
     {
       "source": "财政部",
       "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
@@ -24,12 +78,6 @@
       "title": "关于加快推进会计数智化工作的指导意见",
       "date": "2026-12-23",
       "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "关于印发《会计人才体系建设实施方案（2026—203...",
-      "date": "2026-12-23",
-      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm"
     },
     {
       "source": "中国人民银行",
@@ -140,12 +188,6 @@
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114252827807/index.html"
     },
     {
-      "source": "中国人民银行",
-      "title": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
-      "date": "2026-12-11",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114240587965/index.html"
-    },
-    {
       "source": "财政部会计司",
       "title": "稳步推进国家统一的可持续披露准则体系建设 助力...",
       "date": "2026-12-11",
@@ -158,28 +200,10 @@
       "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121119092744949/index.html"
     },
     {
-      "source": "中国人民银行",
-      "title": "2026年3季度末金融业机构总资产567.2万亿元",
-      "date": "2026-12-10",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121015005859742/index.html"
-    },
-    {
-      "source": "中国人民银行",
-      "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
-      "date": "2026-12-08",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html"
-    },
-    {
       "source": "财政部会计司",
       "title": "健全政府及非营利组织会计准则制度 服务财政科...",
       "date": "2026-12-07",
       "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261203_4005825.htm"
-    },
-    {
-      "source": "中国人民银行",
-      "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
-      "date": "2026-12-05",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120515584864543/index.html"
     },
     {
       "source": "财政部会计司",
@@ -188,28 +212,10 @@
       "url": "http://kjs.mof.gov.cn/zhengcejiedu/202611/t20261130_4005632.htm"
     },
     {
-      "source": "中国人民银行",
-      "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
-      "date": "2026-12-04",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120418133030631/index.html"
-    },
-    {
-      "source": "中国人民银行",
-      "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
-      "date": "2026-12-04",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120417253813246/index.html"
-    },
-    {
       "source": "财政部会计司",
       "title": "关于征求《企业可持续披露准则第2号——生物多样...",
       "date": "2026-12-01",
       "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "加强企业会计准则制度建设实施 提升企业会计信息...",
-      "date": "2026-11-27",
-      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202611/t20261126_4005500.htm"
     },
     {
       "source": "财政部",
@@ -240,12 +246,6 @@
       "title": "关于印发《会计改革与发展 “十五五”规划》的通知",
       "date": "2026-11-11",
       "url": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "关于就国际可持续准则理事会发布的《国际财务报...",
-      "date": "2026-11-11",
-      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261109_4004283.htm"
     }
   ]
 }
