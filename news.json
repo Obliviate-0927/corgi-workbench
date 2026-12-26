@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sources": [
     "国家税务总局",
     "财政部",
@@ -8,10 +8,22 @@
   ],
   "items": [
     {
+      "source": "中国人民银行",
+      "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+      "date": "2026-12-25",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html"
+    },
+    {
       "source": "财政部会计司",
       "title": "推进科学合理的会计人才体系建设 强化高质量发展...",
       "date": "2026-12-25",
       "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261225_4007312.htm"
+    },
+    {
+      "source": "中国人民银行",
+      "title": "中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务...",
+      "date": "2026-12-25",
+      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122516115374145/index.html"
     },
     {
       "source": "财政部",
@@ -174,18 +186,6 @@
       "title": "财政部等三部门明确平潭综合实验区货物进出口税收政策",
       "date": "2026-12-11",
       "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261211_4006372.htm"
-    },
-    {
-      "source": "中国人民银行",
-      "title": "中国人民银行公告﹝2026﹞第31号",
-      "date": "2026-12-11",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114325423163/index.html"
-    },
-    {
-      "source": "中国人民银行",
-      "title": "中国人民银行 澳门金融管理局联合公告",
-      "date": "2026-12-11",
-      "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114252827807/index.html"
     },
     {
       "source": "财政部会计司",
