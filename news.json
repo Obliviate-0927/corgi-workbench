@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sources": [
     "国家税务总局",
     "财政部",
@@ -7,6 +7,54 @@
     "中国人民银行"
   ],
   "items": [
+    {
+      "source": "财政部会计司",
+      "title": "关于印发保险公司财务报表格式及编制说明的通知",
+      "date": "2026-12-30",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261225_4007409.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于印发金融企业财务报表格式及编制说明的通知",
+      "date": "2026-12-30",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261225_4007408.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于印发一般企业财务报表格式及编制说明的通知",
+      "date": "2026-12-30",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261225_4007326.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于印发《企业会计准则解释第21号》的通知",
+      "date": "2026-12-30",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007422.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于印发《企业会计准则——会计科目和主要账务...",
+      "date": "2026-12-30",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261229_4007601.htm"
+    },
+    {
+      "source": "财政部",
+      "title": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
+      "date": "2026-12-29",
+      "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于严格执行企业会计准则 切实做好企业2026年年...",
+      "date": "2026-12-29",
+      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261228_4007427.htm"
+    },
+    {
+      "source": "财政部会计司",
+      "title": "关于印发《〈企业可持续披露准则第1号——气候（...",
+      "date": "2026-12-29",
+      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007550.htm"
+    },
     {
       "source": "财政部",
       "title": "国务院关税税则委员会关于2027年关税调整方案的公告",
@@ -18,12 +66,6 @@
       "title": "《中华人民共和国进出口税则（2027）》发布",
       "date": "2026-12-28",
       "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007458.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "全国会计专业技术资格考试领导小组办公室发布202...",
-      "date": "2026-12-28",
-      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007434.htm"
     },
     {
       "source": "财政部会计司",
@@ -46,12 +88,6 @@
     {
       "source": "财政部",
       "title": "财政部印发《会计人才体系建设实施方案（2026—2030年）》",
-      "date": "2026-12-24",
-      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "关于印发《会计人才体系建设实施方案（2026—203...",
       "date": "2026-12-24",
       "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm"
     },
@@ -104,12 +140,6 @@
       "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm"
     },
     {
-      "source": "财政部会计司",
-      "title": "关于加快推进会计数智化工作的指导意见",
-      "date": "2026-12-23",
-      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm"
-    },
-    {
       "source": "中国人民银行",
       "title": "2026年11月金融市场运行情况",
       "date": "2026-12-23",
@@ -138,12 +168,6 @@
       "title": "从事证券服务业务会计师事务所注销备案名单",
       "date": "2026-12-18",
       "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261218_4006923.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "关于印发《政府会计准则制度解释第8号》的通知",
-      "date": "2026-12-17",
-      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm"
     },
     {
       "source": "财政部",
@@ -222,30 +246,6 @@
       "title": "健全政府及非营利组织会计准则制度 服务财政科...",
       "date": "2026-12-07",
       "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261203_4005825.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "以标准之治 赋能行业高质量发展迈上新台阶——新...",
-      "date": "2026-12-04",
-      "url": "http://kjs.mof.gov.cn/zhengcejiedu/202611/t20261130_4005632.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "关于征求《企业可持续披露准则第2号——生物多样...",
-      "date": "2026-12-01",
-      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm"
-    },
-    {
-      "source": "财政部",
-      "title": "财政部等五部门制定印发 《常态化帮扶资金绩效评价办法》",
-      "date": "2026-11-25",
-      "url": "http://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202611/t20261124_4005326.htm"
-    },
-    {
-      "source": "财政部会计司",
-      "title": "2026年中国内地与香港企业会计准则保持持续趋同",
-      "date": "2026-11-19",
-      "url": "http://kjs.mof.gov.cn/guojidongtai/202611/t20261118_4004929.htm"
     }
   ]
 }
